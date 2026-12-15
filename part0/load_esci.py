@@ -10,8 +10,8 @@ examples = examples[
     (examples["small_version"] == 1) & (examples["product_locale"] == "us")
 ]
 
-print("query_id uniques:", examples["query_id"].nunique())
-print("lignes:", len(examples))
+print("Unique query_id:", examples["query_id"].nunique())
+print("rows:", len(examples))
 label_share = examples["esci_label"].value_counts(normalize=True).mul(100).round(2)
 for label, share in label_share.items():
     print(f"{label}: {share:.2f} %")

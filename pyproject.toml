@@ -1,7 +1,7 @@
 [project]
 name = "applied-ai-portfolio"
 version = "0.1.0"
-description = "Add your description here"
+description = "Applied AI engineering portfolio: LLM evaluation, RAG and agents on the Amazon ESCI dataset"
 readme = "README.md"
 authors = [
     { name = "benjamindahan", email = "benn.dahann@gmail.com" }
